@@ -1,0 +1,17 @@
+# Hackathon data must never be committed (NDA and Terms)
+data/
+*.parquet
+*.csv
+*.feather
+*.pkl
+*.joblib
+*.safetensors
+
+# Data Guide details and anything private
+planning/private/
+
+# Python and tools
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
